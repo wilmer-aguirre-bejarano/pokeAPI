@@ -1,0 +1,35 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f0f8ff;
+    color: #333;
+    text-align: center;
+    padding: 20px;
+  }
+
+  h1 {
+    color: #ff4500;
+    margin-bottom: 30px;
+  }
+
+  ul#lista-pokemon {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  ul#lista-pokemon li {
+    background-color: #fff;
+    border: 2px solid #ffcc00;
+    border-radius: 10px;
+    padding: 10px 20px;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+  }
+
+  ul#lista-pokemon li:hover {
+    transform: scale(1.05);
+    background-color: #ffe4b5;
+  }
